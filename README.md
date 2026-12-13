@@ -17,6 +17,3 @@ Saisir les noms complets des classes de filtre et de compression proposés par
 l’application, par exemple `ma.glsid.designpatterns.filter.FiltreNegatif` et
 `ma.glsid.designpatterns.compression.CompresseurRLE`. Le jeu d’entiers saisi
 représente les pixels de l’image.
-
-Les rapports et leurs figures sont conservés à côté du projet dans le dossier
-local `travail`; ils ne font pas partie du dépôt du code.
